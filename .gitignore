@@ -1,0 +1,4 @@
+# Опционально: не коммитить бинарники NoitaPatcher (если качаете релиз вручную)
+# NoitaPatcher/noitapatcher.dll
+# NoitaPatcher/noitapatcher.pdb
+# NoitaPatcher/noitapatcher/nsew/nsew_native.dll

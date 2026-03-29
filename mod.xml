@@ -1,0 +1,6 @@
+<Mod
+	name="Relax 2 — idle pause (NoitaPatcher)"
+	description="Пауза симуляции при отсутствии ввода, без экрана паузы. Требует NoitaPatcher (DLL в папке мода), unsafe mods."
+	request_no_api_restrictions="1"
+>
+</Mod>
